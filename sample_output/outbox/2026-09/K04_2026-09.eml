@@ -1,0 +1,53 @@
+From: kri-alerts@example.com
+To: onboarding.head@example.com, op.risk.manager@example.com,
+ head.operational.risk@example.com, chief.risk.officer@example.com
+Subject:
+ [KRI ESCALATED] K04 Applications breaching 48-hour onboarding SLA - 2026-09
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============2265040875174259319=="
+
+--===============2265040875174259319==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+KRI K04 alerts for 2026-09:
+- RED_PERSISTENT (Escalated): Red for 2 consecutive months (now 12.5%; green =
+<=3D 5%, red beyond 10%). Escalated to CRO.
+
+--===============2265040875174259319==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body style=3D"font-family:Segoe UI,Arial,sans-serif;font-size:14px;col=
+or:#0b0b0b">
+<p>KRI <b>K04 - Applications breaching 48-hour onboarding SLA</b> has trigger=
+ed the following alert(s) for <b>2026-09</b>:</p>
+<ul><li><b>RED_PERSISTENT</b> (Escalated): Red for 2 consecutive months (now =
+12.5%; green &lt;=3D 5%, red beyond 10%). Escalated to CRO.</li></ul>
+<p><b>Owner:</b> Head of Onboarding Ops<br><b>Severity:</b> Escalated<br>
+<b>Response required by:</b> 02 Oct 2026 (root cause, action plan and target =
+date)</p>
+<table style=3D"border-collapse:collapse;border:1px solid #ccc"><tr style=3D"=
+background:#1F3864;color:#fff">
+<th style=3D"padding:4px 10px">Month</th><th style=3D"padding:4px 10px">Value=
+ (%)</th><th style=3D"padding:4px 10px">Status</th></tr><tr><td style=3D'padd=
+ing:4px 10px'>2026-04</td><td style=3D'padding:4px 10px;text-align:right'>6.2=
+</td><td style=3D'padding:4px 10px;background:#FFEB9C'>Amber</td></tr><tr><td=
+ style=3D'padding:4px 10px'>2026-05</td><td style=3D'padding:4px 10px;text-al=
+ign:right'>7.1</td><td style=3D'padding:4px 10px;background:#FFEB9C'>Amber</t=
+d></tr><tr><td style=3D'padding:4px 10px'>2026-06</td><td style=3D'padding:4p=
+x 10px;text-align:right'>8.4</td><td style=3D'padding:4px 10px;background:#FF=
+EB9C'>Amber</td></tr><tr><td style=3D'padding:4px 10px'>2026-07</td><td style=
+=3D'padding:4px 10px;text-align:right'>9.6</td><td style=3D'padding:4px 10px;=
+background:#FFEB9C'>Amber</td></tr><tr><td style=3D'padding:4px 10px'>2026-08=
+</td><td style=3D'padding:4px 10px;text-align:right'>10.8</td><td style=3D'pa=
+dding:4px 10px;background:#FFC7CE'>Red</td></tr><tr><td style=3D'padding:4px =
+10px'>2026-09</td><td style=3D'padding:4px 10px;text-align:right'>12.5</td><t=
+d style=3D'padding:4px 10px;background:#FFC7CE'>Red</td></tr></table>
+<p style=3D"color:#52514e;font-size:12px">Limits: green &le; 5,
+red beyond 10. Automated message from the KRI monitoring process.</p></body><=
+/html>
+
+--===============2265040875174259319==--

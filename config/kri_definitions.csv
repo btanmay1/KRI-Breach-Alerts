@@ -1,0 +1,11 @@
+kri_id,name,unit,direction,green_limit,amber_limit,owner,owner_email
+K01,Applications with incomplete KYC documents at first submission,%,lower_is_better,3.0,5.0,Head of Onboarding Ops,onboarding.head@example.com
+K02,Sanctions alerts not cleared within 24 hours,count,lower_is_better,2,5,MLRO,mlro@example.com
+K03,High-risk customers onboarded without EDD sign-off,%,lower_is_better,0.5,1.0,KYC Policy Lead,kyc.policy@example.com
+K04,Applications breaching 48-hour onboarding SLA,%,lower_is_better,5.0,10.0,Head of Onboarding Ops,onboarding.head@example.com
+K05,Early-life fraud cases per 10000 new cards,ratio,lower_is_better,3.0,6.0,Fraud Risk Manager,fraud.risk@example.com
+K06,Disputes resolved within 30 days,%,higher_is_better,85.0,75.0,Head of Disputes,disputes.head@example.com
+K07,Data entry error rate in QC sample,%,lower_is_better,2.0,4.0,Data Governance Lead,data.gov@example.com
+K08,Control test pass rate (first line),%,higher_is_better,95.0,90.0,Control Manager,control.mgr@example.com
+K09,Open audit issues past due date,count,lower_is_better,2,5,Head of Operational Risk,orm.head@example.com
+K10,Complaints per 1000 active accounts,ratio,lower_is_better,40.0,50.0,Head of Customer Service,cs.head@example.com

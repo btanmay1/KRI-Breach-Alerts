@@ -1,0 +1,50 @@
+From: kri-alerts@example.com
+To: onboarding.head@example.com
+Subject: [KRI LOW] K01 Applications with incomplete KYC documents at first
+ submission - 2026-03
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============5123080885734863825=="
+
+--===============5123080885734863825==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+KRI K01 alerts for 2026-03:
+- APPROACHING_LIMIT (Low): Green but close to the green limit (2.5% vs 3%; ea=
+rly-warning zone =3D 25% of the green-to-red band).
+
+--===============5123080885734863825==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body style=3D"font-family:Segoe UI,Arial,sans-serif;font-size:14px;col=
+or:#0b0b0b">
+<p>KRI <b>K01 - Applications with incomplete KYC documents at first submissio=
+n</b> has triggered the following alert(s) for <b>2026-03</b>:</p>
+<ul><li><b>APPROACHING_LIMIT</b> (Low): Green but close to the green limit (2=
+.5% vs 3%; early-warning zone =3D 25% of the green-to-red band).</li></ul>
+<p><b>Owner:</b> Head of Onboarding Ops<br><b>Severity:</b> Low<br>
+<b>Response required by:</b> 30 Apr 2026 (root cause, action plan and target =
+date)</p>
+<table style=3D"border-collapse:collapse;border:1px solid #ccc"><tr style=3D"=
+background:#1F3864;color:#fff">
+<th style=3D"padding:4px 10px">Month</th><th style=3D"padding:4px 10px">Value=
+ (%)</th><th style=3D"padding:4px 10px">Status</th></tr><tr><td style=3D'padd=
+ing:4px 10px'>2025-11</td><td style=3D'padding:4px 10px;text-align:right'>2.1=
+</td><td style=3D'padding:4px 10px;background:#C6EFCE'>Green</td></tr><tr><td=
+ style=3D'padding:4px 10px'>2025-12</td><td style=3D'padding:4px 10px;text-al=
+ign:right'>2.3</td><td style=3D'padding:4px 10px;background:#C6EFCE'>Green</t=
+d></tr><tr><td style=3D'padding:4px 10px'>2026-01</td><td style=3D'padding:4p=
+x 10px;text-align:right'>2.2</td><td style=3D'padding:4px 10px;background:#C6=
+EFCE'>Green</td></tr><tr><td style=3D'padding:4px 10px'>2026-02</td><td style=
+=3D'padding:4px 10px;text-align:right'>2.4</td><td style=3D'padding:4px 10px;=
+background:#C6EFCE'>Green</td></tr><tr><td style=3D'padding:4px 10px'>2026-03=
+</td><td style=3D'padding:4px 10px;text-align:right'>2.5</td><td style=3D'pad=
+ding:4px 10px;background:#C6EFCE'>Green</td></tr></table>
+<p style=3D"color:#52514e;font-size:12px">Limits: green &le; 3,
+red beyond 5. Automated message from the KRI monitoring process.</p></body></=
+html>
+
+--===============5123080885734863825==--

@@ -1,0 +1,51 @@
+From: kri-alerts@example.com
+To: control.mgr@example.com
+Subject: [KRI MEDIUM] K08 Control test pass rate (first line) - 2026-09
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============1761123089886785936=="
+
+--===============1761123089886785936==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+KRI K08 alerts for 2026-09:
+- DETERIORATING_TREND (Medium): Worsened 3 months in a row: 98.9% -> 98.1% ->=
+ 97.6% -> 97%.
+
+--===============1761123089886785936==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body style=3D"font-family:Segoe UI,Arial,sans-serif;font-size:14px;col=
+or:#0b0b0b">
+<p>KRI <b>K08 - Control test pass rate (first line)</b> has triggered the fol=
+lowing alert(s) for <b>2026-09</b>:</p>
+<ul><li><b>DETERIORATING_TREND</b> (Medium): Worsened 3 months in a row: 98.9=
+% -&gt; 98.1% -&gt; 97.6% -&gt; 97%.</li></ul>
+<p><b>Owner:</b> Control Manager<br><b>Severity:</b> Medium<br>
+<b>Response required by:</b> 15 Oct 2026 (root cause, action plan and target =
+date)</p>
+<table style=3D"border-collapse:collapse;border:1px solid #ccc"><tr style=3D"=
+background:#1F3864;color:#fff">
+<th style=3D"padding:4px 10px">Month</th><th style=3D"padding:4px 10px">Value=
+ (%)</th><th style=3D"padding:4px 10px">Status</th></tr><tr><td style=3D'padd=
+ing:4px 10px'>2026-04</td><td style=3D'padding:4px 10px;text-align:right'>99<=
+/td><td style=3D'padding:4px 10px;background:#C6EFCE'>Green</td></tr><tr><td =
+style=3D'padding:4px 10px'>2026-05</td><td style=3D'padding:4px 10px;text-ali=
+gn:right'>98.7</td><td style=3D'padding:4px 10px;background:#C6EFCE'>Green</t=
+d></tr><tr><td style=3D'padding:4px 10px'>2026-06</td><td style=3D'padding:4p=
+x 10px;text-align:right'>98.9</td><td style=3D'padding:4px 10px;background:#C=
+6EFCE'>Green</td></tr><tr><td style=3D'padding:4px 10px'>2026-07</td><td styl=
+e=3D'padding:4px 10px;text-align:right'>98.1</td><td style=3D'padding:4px 10p=
+x;background:#C6EFCE'>Green</td></tr><tr><td style=3D'padding:4px 10px'>2026-=
+08</td><td style=3D'padding:4px 10px;text-align:right'>97.6</td><td style=3D'=
+padding:4px 10px;background:#C6EFCE'>Green</td></tr><tr><td style=3D'padding:=
+4px 10px'>2026-09</td><td style=3D'padding:4px 10px;text-align:right'>97</td>=
+<td style=3D'padding:4px 10px;background:#C6EFCE'>Green</td></tr></table>
+<p style=3D"color:#52514e;font-size:12px">Limits: green &ge; 95,
+red beyond 90. Automated message from the KRI monitoring process.</p></body><=
+/html>
+
+--===============1761123089886785936==--

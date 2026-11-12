@@ -1,0 +1,27 @@
+{
+  "K01|APPROACHING_LIMIT": {
+    "opened": "2026-05",
+    "severity": "Low",
+    "last_seen": "2026-10"
+  },
+  "K04|RED_PERSISTENT": {
+    "opened": "2026-09",
+    "severity": "Escalated",
+    "last_seen": "2026-10"
+  },
+  "K08|APPROACHING_LIMIT": {
+    "opened": "2026-10",
+    "severity": "Low",
+    "last_seen": "2026-10"
+  },
+  "K08|DETERIORATING_TREND": {
+    "opened": "2026-09",
+    "severity": "Medium",
+    "last_seen": "2026-10"
+  },
+  "K09|RECOVERED": {
+    "opened": "2026-10",
+    "severity": "Info",
+    "last_seen": "2026-10"
+  }
+}

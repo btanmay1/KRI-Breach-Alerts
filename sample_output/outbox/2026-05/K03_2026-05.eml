@@ -1,0 +1,51 @@
+From: kri-alerts@example.com
+To: kyc.policy@example.com
+Subject:
+ [KRI INFO] K03 High-risk customers onboarded without EDD sign-off - 2026-05
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============3367451361824384618=="
+
+--===============3367451361824384618==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+KRI K03 alerts for 2026-05:
+- RECOVERED (Info): Back to Green at 0.3% after Red last month.
+
+--===============3367451361824384618==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body style=3D"font-family:Segoe UI,Arial,sans-serif;font-size:14px;col=
+or:#0b0b0b">
+<p>KRI <b>K03 - High-risk customers onboarded without EDD sign-off</b> has tr=
+iggered the following alert(s) for <b>2026-05</b>:</p>
+<ul><li><b>RECOVERED</b> (Info): Back to Green at 0.3% after Red last month.<=
+/li></ul>
+<p><b>Owner:</b> KYC Policy Lead<br><b>Severity:</b> Info<br>
+<b>Response required by:</b> 31 May 2026 (root cause, action plan and target =
+date)</p>
+<table style=3D"border-collapse:collapse;border:1px solid #ccc"><tr style=3D"=
+background:#1F3864;color:#fff">
+<th style=3D"padding:4px 10px">Month</th><th style=3D"padding:4px 10px">Value=
+ (%)</th><th style=3D"padding:4px 10px">Status</th></tr><tr><td style=3D'padd=
+ing:4px 10px'>2025-12</td><td style=3D'padding:4px 10px;text-align:right'>0.3=
+</td><td style=3D'padding:4px 10px;background:#C6EFCE'>Green</td></tr><tr><td=
+ style=3D'padding:4px 10px'>2026-01</td><td style=3D'padding:4px 10px;text-al=
+ign:right'>0.2</td><td style=3D'padding:4px 10px;background:#C6EFCE'>Green</t=
+d></tr><tr><td style=3D'padding:4px 10px'>2026-02</td><td style=3D'padding:4p=
+x 10px;text-align:right'>0.3</td><td style=3D'padding:4px 10px;background:#C6=
+EFCE'>Green</td></tr><tr><td style=3D'padding:4px 10px'>2026-03</td><td style=
+=3D'padding:4px 10px;text-align:right'>0.2</td><td style=3D'padding:4px 10px;=
+background:#C6EFCE'>Green</td></tr><tr><td style=3D'padding:4px 10px'>2026-04=
+</td><td style=3D'padding:4px 10px;text-align:right'>1.4</td><td style=3D'pad=
+ding:4px 10px;background:#FFC7CE'>Red</td></tr><tr><td style=3D'padding:4px 1=
+0px'>2026-05</td><td style=3D'padding:4px 10px;text-align:right'>0.3</td><td =
+style=3D'padding:4px 10px;background:#C6EFCE'>Green</td></tr></table>
+<p style=3D"color:#52514e;font-size:12px">Limits: green &le; 0.5,
+red beyond 1. Automated message from the KRI monitoring process.</p></body></=
+html>
+
+--===============3367451361824384618==--

@@ -1,0 +1,55 @@
+month,kri_id,kri,rule,severity,message,open_since,notified,recipients
+2025-12,K04,Applications breaching 48-hour onboarding SLA,APPROACHING_LIMIT,Low,Green but close to the green limit (3.8% vs 5%; early-warning zone = 25% of the green-to-red band).,2025-12,yes,onboarding.head@example.com
+2026-01,K04,Applications breaching 48-hour onboarding SLA,APPROACHING_LIMIT,Low,Green but close to the green limit (4.1% vs 5%; early-warning zone = 25% of the green-to-red band).,2025-12,no (already open),
+2026-02,K04,Applications breaching 48-hour onboarding SLA,APPROACHING_LIMIT,Low,Green but close to the green limit (4.6% vs 5%; early-warning zone = 25% of the green-to-red band).,2025-12,no (already open),
+2026-02,K04,Applications breaching 48-hour onboarding SLA,DETERIORATING_TREND,Medium,Worsened 3 months in a row: 3.5% -> 3.8% -> 4.1% -> 4.6%.,2026-02,yes,onboarding.head@example.com
+2026-03,K01,Applications with incomplete KYC documents at first submission,APPROACHING_LIMIT,Low,Green but close to the green limit (2.5% vs 3%; early-warning zone = 25% of the green-to-red band).,2026-03,yes,onboarding.head@example.com
+2026-03,K04,Applications breaching 48-hour onboarding SLA,NEW_AMBER,Medium,"Moved from Green to Amber at 5.4% (green <= 5%, red beyond 10%).",2026-03,yes,onboarding.head@example.com
+2026-03,K04,Applications breaching 48-hour onboarding SLA,DETERIORATING_TREND,Medium,Worsened 3 months in a row: 3.8% -> 4.1% -> 4.6% -> 5.4%.,2026-02,no (already open),
+2026-03,K04,Applications breaching 48-hour onboarding SLA,APPROACHING_LIMIT,-,Condition no longer present; alert closed.,2025-12,closed,
+2026-04,K03,High-risk customers onboarded without EDD sign-off,RED_BREACH,Critical,"Breached the red limit at 1.4% (green <= 0.5%, red beyond 1%).",2026-04,yes,"kyc.policy@example.com, op.risk.manager@example.com, head.operational.risk@example.com"
+2026-04,K04,Applications breaching 48-hour onboarding SLA,DETERIORATING_TREND,Medium,Worsened 3 months in a row: 4.1% -> 4.6% -> 5.4% -> 6.2%.,2026-02,no (already open),
+2026-04,K06,Disputes resolved within 30 days,NEW_AMBER,Medium,"Moved from Green to Amber at 84% (green >= 85%, red beyond 75%).",2026-04,yes,disputes.head@example.com
+2026-04,K06,Disputes resolved within 30 days,DETERIORATING_TREND,Medium,Worsened 3 months in a row: 92% -> 89% -> 88% -> 84%.,2026-04,yes,disputes.head@example.com
+2026-04,K01,Applications with incomplete KYC documents at first submission,APPROACHING_LIMIT,-,Condition no longer present; alert closed.,2026-03,closed,
+2026-04,K04,Applications breaching 48-hour onboarding SLA,NEW_AMBER,-,Condition no longer present; alert closed.,2026-03,closed,
+2026-05,K01,Applications with incomplete KYC documents at first submission,APPROACHING_LIMIT,Low,Green but close to the green limit (2.6% vs 3%; early-warning zone = 25% of the green-to-red band).,2026-05,yes,onboarding.head@example.com
+2026-05,K03,High-risk customers onboarded without EDD sign-off,RECOVERED,Info,Back to Green at 0.3% after Red last month.,2026-05,yes,kyc.policy@example.com
+2026-05,K04,Applications breaching 48-hour onboarding SLA,AMBER_PERSISTENT,High,"Amber or worse for 3 consecutive months (now 7.1%; green <= 5%, red beyond 10%).",2026-05,yes,"onboarding.head@example.com, op.risk.manager@example.com"
+2026-05,K04,Applications breaching 48-hour onboarding SLA,DETERIORATING_TREND,Medium,Worsened 3 months in a row: 4.6% -> 5.4% -> 6.2% -> 7.1%.,2026-02,no (already open),
+2026-05,K06,Disputes resolved within 30 days,DETERIORATING_TREND,Medium,Worsened 3 months in a row: 89% -> 88% -> 84% -> 82%.,2026-04,no (already open),
+2026-05,K03,High-risk customers onboarded without EDD sign-off,RED_BREACH,-,Condition no longer present; alert closed.,2026-04,closed,
+2026-05,K06,Disputes resolved within 30 days,NEW_AMBER,-,Condition no longer present; alert closed.,2026-04,closed,
+2026-06,K01,Applications with incomplete KYC documents at first submission,APPROACHING_LIMIT,Low,Green but close to the green limit (2.7% vs 3%; early-warning zone = 25% of the green-to-red band).,2026-05,no (already open),
+2026-06,K04,Applications breaching 48-hour onboarding SLA,AMBER_PERSISTENT,High,"Amber or worse for 4 consecutive months (now 8.4%; green <= 5%, red beyond 10%).",2026-05,no (already open),
+2026-06,K04,Applications breaching 48-hour onboarding SLA,DETERIORATING_TREND,Medium,Worsened 3 months in a row: 5.4% -> 6.2% -> 7.1% -> 8.4%.,2026-02,no (already open),
+2026-06,K06,Disputes resolved within 30 days,AMBER_PERSISTENT,High,"Amber or worse for 3 consecutive months (now 80%; green >= 85%, red beyond 75%).",2026-06,yes,"disputes.head@example.com, op.risk.manager@example.com"
+2026-06,K06,Disputes resolved within 30 days,DETERIORATING_TREND,Medium,Worsened 3 months in a row: 88% -> 84% -> 82% -> 80%.,2026-04,no (already open),
+2026-06,K03,High-risk customers onboarded without EDD sign-off,RECOVERED,-,Condition no longer present; alert closed.,2026-05,closed,
+2026-07,K01,Applications with incomplete KYC documents at first submission,APPROACHING_LIMIT,Low,Green but close to the green limit (2.6% vs 3%; early-warning zone = 25% of the green-to-red band).,2026-05,no (already open),
+2026-07,K04,Applications breaching 48-hour onboarding SLA,AMBER_PERSISTENT,High,"Amber or worse for 5 consecutive months (now 9.6%; green <= 5%, red beyond 10%).",2026-05,no (already open),
+2026-07,K04,Applications breaching 48-hour onboarding SLA,DETERIORATING_TREND,Medium,Worsened 3 months in a row: 6.2% -> 7.1% -> 8.4% -> 9.6%.,2026-02,no (already open),
+2026-07,K06,Disputes resolved within 30 days,AMBER_PERSISTENT,High,"Amber or worse for 4 consecutive months (now 83%; green >= 85%, red beyond 75%).",2026-06,no (already open),
+2026-07,K09,Open audit issues past due date,DATA_MISSING,High,No value submitted for 2026-07. The KRI cannot be assessed.,2026-07,yes,"orm.head@example.com, op.risk.manager@example.com"
+2026-07,K06,Disputes resolved within 30 days,DETERIORATING_TREND,-,Condition no longer present; alert closed.,2026-04,closed,
+2026-08,K01,Applications with incomplete KYC documents at first submission,APPROACHING_LIMIT,Low,Green but close to the green limit (2.8% vs 3%; early-warning zone = 25% of the green-to-red band).,2026-05,no (already open),
+2026-08,K04,Applications breaching 48-hour onboarding SLA,RED_BREACH,Critical,"Breached the red limit at 10.8% (green <= 5%, red beyond 10%).",2026-08,yes,"onboarding.head@example.com, op.risk.manager@example.com, head.operational.risk@example.com"
+2026-08,K06,Disputes resolved within 30 days,RECOVERED,Info,Back to Green at 86% after Amber last month.,2026-08,yes,disputes.head@example.com
+2026-08,K06,Disputes resolved within 30 days,APPROACHING_LIMIT,Low,Green but close to the green limit (86% vs 85%; early-warning zone = 25% of the green-to-red band).,2026-08,yes,disputes.head@example.com
+2026-08,K04,Applications breaching 48-hour onboarding SLA,AMBER_PERSISTENT,-,Condition no longer present; alert closed.,2026-05,closed,
+2026-08,K04,Applications breaching 48-hour onboarding SLA,DETERIORATING_TREND,-,Condition no longer present; alert closed.,2026-02,closed,
+2026-08,K06,Disputes resolved within 30 days,AMBER_PERSISTENT,-,Condition no longer present; alert closed.,2026-06,closed,
+2026-08,K09,Open audit issues past due date,DATA_MISSING,-,Condition no longer present; alert closed.,2026-07,closed,
+2026-09,K01,Applications with incomplete KYC documents at first submission,APPROACHING_LIMIT,Low,Green but close to the green limit (2.75% vs 3%; early-warning zone = 25% of the green-to-red band).,2026-05,no (already open),
+2026-09,K04,Applications breaching 48-hour onboarding SLA,RED_PERSISTENT,Escalated,"Red for 2 consecutive months (now 12.5%; green <= 5%, red beyond 10%). Escalated to CRO.",2026-09,yes,"onboarding.head@example.com, op.risk.manager@example.com, head.operational.risk@example.com, chief.risk.officer@example.com"
+2026-09,K08,Control test pass rate (first line),DETERIORATING_TREND,Medium,Worsened 3 months in a row: 98.9% -> 98.1% -> 97.6% -> 97%.,2026-09,yes,control.mgr@example.com
+2026-09,K09,Open audit issues past due date,NEW_AMBER,Medium,"Moved from Green to Amber at 3 (green <= 2, red beyond 5).",2026-09,yes,orm.head@example.com
+2026-09,K04,Applications breaching 48-hour onboarding SLA,RED_BREACH,-,Condition no longer present; alert closed.,2026-08,closed,
+2026-09,K06,Disputes resolved within 30 days,RECOVERED,-,Condition no longer present; alert closed.,2026-08,closed,
+2026-09,K06,Disputes resolved within 30 days,APPROACHING_LIMIT,-,Condition no longer present; alert closed.,2026-08,closed,
+2026-10,K01,Applications with incomplete KYC documents at first submission,APPROACHING_LIMIT,Low,Green but close to the green limit (2.85% vs 3%; early-warning zone = 25% of the green-to-red band).,2026-05,no (already open),
+2026-10,K04,Applications breaching 48-hour onboarding SLA,RED_PERSISTENT,Escalated,"Red for 3 consecutive months (now 13.1%; green <= 5%, red beyond 10%). Escalated to CRO.",2026-09,no (already open),
+2026-10,K08,Control test pass rate (first line),APPROACHING_LIMIT,Low,Green but close to the green limit (96.2% vs 95%; early-warning zone = 25% of the green-to-red band).,2026-10,yes,control.mgr@example.com
+2026-10,K08,Control test pass rate (first line),DETERIORATING_TREND,Medium,Worsened 3 months in a row: 98.1% -> 97.6% -> 97% -> 96.2%.,2026-09,no (already open),
+2026-10,K09,Open audit issues past due date,RECOVERED,Info,Back to Green at 1 after Amber last month.,2026-10,yes,orm.head@example.com
+2026-10,K09,Open audit issues past due date,NEW_AMBER,-,Condition no longer present; alert closed.,2026-09,closed,

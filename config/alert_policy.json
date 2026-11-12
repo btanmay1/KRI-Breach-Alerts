@@ -1,0 +1,22 @@
+{
+  "approaching_band_fraction": 0.25,
+  "persistent_months": 3,
+  "trend_months": 3,
+  "escalate_red_after_months": 2,
+  "recipients": {
+    "risk_manager": "op.risk.manager@example.com",
+    "head_orm": "head.operational.risk@example.com",
+    "cro": "chief.risk.officer@example.com"
+  },
+  "escalation_matrix": {
+    "Low":      ["owner"],
+    "Medium":   ["owner"],
+    "High":     ["owner", "risk_manager"],
+    "Critical": ["owner", "risk_manager", "head_orm"],
+    "Escalated":["owner", "risk_manager", "head_orm", "cro"],
+    "Info":     ["owner"]
+  },
+  "response_due_days": {"Low": 30, "Medium": 15, "High": 7, "Critical": 2, "Escalated": 2, "Info": 0},
+  "smtp": {"host_env": "KRI_SMTP_HOST", "port_env": "KRI_SMTP_PORT", "user_env": "KRI_SMTP_USER", "password_env": "KRI_SMTP_PASSWORD",
+           "from": "kri-alerts@example.com"}
+}

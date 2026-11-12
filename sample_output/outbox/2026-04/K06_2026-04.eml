@@ -1,0 +1,54 @@
+From: kri-alerts@example.com
+To: disputes.head@example.com
+Subject: [KRI MEDIUM] K06 Disputes resolved within 30 days - 2026-04
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============8380250378428371914=="
+
+--===============8380250378428371914==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+KRI K06 alerts for 2026-04:
+- NEW_AMBER (Medium): Moved from Green to Amber at 84% (green >=3D 85%, red b=
+eyond 75%).
+- DETERIORATING_TREND (Medium): Worsened 3 months in a row: 92% -> 89% -> 88%=
+ -> 84%.
+
+--===============8380250378428371914==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body style=3D"font-family:Segoe UI,Arial,sans-serif;font-size:14px;col=
+or:#0b0b0b">
+<p>KRI <b>K06 - Disputes resolved within 30 days</b> has triggered the follow=
+ing alert(s) for <b>2026-04</b>:</p>
+<ul><li><b>NEW_AMBER</b> (Medium): Moved from Green to Amber at 84% (green &g=
+t;=3D 85%, red beyond 75%).</li><li><b>DETERIORATING_TREND</b> (Medium): Wors=
+ened 3 months in a row: 92% -&gt; 89% -&gt; 88% -&gt; 84%.</li></ul>
+<p><b>Owner:</b> Head of Disputes<br><b>Severity:</b> Medium<br>
+<b>Response required by:</b> 15 May 2026 (root cause, action plan and target =
+date)</p>
+<table style=3D"border-collapse:collapse;border:1px solid #ccc"><tr style=3D"=
+background:#1F3864;color:#fff">
+<th style=3D"padding:4px 10px">Month</th><th style=3D"padding:4px 10px">Value=
+ (%)</th><th style=3D"padding:4px 10px">Status</th></tr><tr><td style=3D'padd=
+ing:4px 10px'>2025-11</td><td style=3D'padding:4px 10px;text-align:right'>91<=
+/td><td style=3D'padding:4px 10px;background:#C6EFCE'>Green</td></tr><tr><td =
+style=3D'padding:4px 10px'>2025-12</td><td style=3D'padding:4px 10px;text-ali=
+gn:right'>90</td><td style=3D'padding:4px 10px;background:#C6EFCE'>Green</td>=
+</tr><tr><td style=3D'padding:4px 10px'>2026-01</td><td style=3D'padding:4px =
+10px;text-align:right'>92</td><td style=3D'padding:4px 10px;background:#C6EFC=
+E'>Green</td></tr><tr><td style=3D'padding:4px 10px'>2026-02</td><td style=3D=
+'padding:4px 10px;text-align:right'>89</td><td style=3D'padding:4px 10px;back=
+ground:#C6EFCE'>Green</td></tr><tr><td style=3D'padding:4px 10px'>2026-03</td=
+><td style=3D'padding:4px 10px;text-align:right'>88</td><td style=3D'padding:=
+4px 10px;background:#C6EFCE'>Green</td></tr><tr><td style=3D'padding:4px 10px=
+'>2026-04</td><td style=3D'padding:4px 10px;text-align:right'>84</td><td styl=
+e=3D'padding:4px 10px;background:#FFEB9C'>Amber</td></tr></table>
+<p style=3D"color:#52514e;font-size:12px">Limits: green &ge; 85,
+red beyond 75. Automated message from the KRI monitoring process.</p></body><=
+/html>
+
+--===============8380250378428371914==--

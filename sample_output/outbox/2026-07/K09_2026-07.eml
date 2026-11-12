@@ -1,0 +1,51 @@
+From: kri-alerts@example.com
+To: orm.head@example.com, op.risk.manager@example.com
+Subject: [KRI HIGH] K09 Open audit issues past due date - 2026-07
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============8323602174513682444=="
+
+--===============8323602174513682444==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+KRI K09 alerts for 2026-07:
+- DATA_MISSING (High): No value submitted for 2026-07. The KRI cannot be asse=
+ssed.
+
+--===============8323602174513682444==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body style=3D"font-family:Segoe UI,Arial,sans-serif;font-size:14px;col=
+or:#0b0b0b">
+<p>KRI <b>K09 - Open audit issues past due date</b> has triggered the followi=
+ng alert(s) for <b>2026-07</b>:</p>
+<ul><li><b>DATA_MISSING</b> (High): No value submitted for 2026-07. The KRI c=
+annot be assessed.</li></ul>
+<p><b>Owner:</b> Head of Operational Risk<br><b>Severity:</b> High<br>
+<b>Response required by:</b> 07 Aug 2026 (root cause, action plan and target =
+date)</p>
+<table style=3D"border-collapse:collapse;border:1px solid #ccc"><tr style=3D"=
+background:#1F3864;color:#fff">
+<th style=3D"padding:4px 10px">Month</th><th style=3D"padding:4px 10px">Value=
+ (count)</th><th style=3D"padding:4px 10px">Status</th></tr><tr><td style=3D'=
+padding:4px 10px'>2026-01</td><td style=3D'padding:4px 10px;text-align:right'=
+>1</td><td style=3D'padding:4px 10px;background:#C6EFCE'>Green</td></tr><tr><=
+td style=3D'padding:4px 10px'>2026-02</td><td style=3D'padding:4px 10px;text-=
+align:right'>0</td><td style=3D'padding:4px 10px;background:#C6EFCE'>Green</t=
+d></tr><tr><td style=3D'padding:4px 10px'>2026-03</td><td style=3D'padding:4p=
+x 10px;text-align:right'>0</td><td style=3D'padding:4px 10px;background:#C6EF=
+CE'>Green</td></tr><tr><td style=3D'padding:4px 10px'>2026-04</td><td style=
+=3D'padding:4px 10px;text-align:right'>1</td><td style=3D'padding:4px 10px;ba=
+ckground:#C6EFCE'>Green</td></tr><tr><td style=3D'padding:4px 10px'>2026-05</=
+td><td style=3D'padding:4px 10px;text-align:right'>1</td><td style=3D'padding=
+:4px 10px;background:#C6EFCE'>Green</td></tr><tr><td style=3D'padding:4px 10p=
+x'>2026-06</td><td style=3D'padding:4px 10px;text-align:right'>1</td><td styl=
+e=3D'padding:4px 10px;background:#C6EFCE'>Green</td></tr></table>
+<p style=3D"color:#52514e;font-size:12px">Limits: green &le; 2,
+red beyond 5. Automated message from the KRI monitoring process.</p></body></=
+html>
+
+--===============8323602174513682444==--
