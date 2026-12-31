@@ -1,0 +1,10 @@
+flowchart LR
+    V[Monthly values] --> R[8 alert rules]
+    R --> S{Already told<br/>someone?}
+    S -->|no, or it got worse| E[Send e-mail]
+    S -->|yes, unchanged| L[Log only]
+    E --> O[Owner]
+    E -->|high| M[+ Risk manager]
+    E -->|critical| H[+ Head of risk]
+    E -->|red for 2+ months| C[+ CRO]
+    style C fill:#dc2626,color:#fff

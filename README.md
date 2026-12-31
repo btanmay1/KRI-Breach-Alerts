@@ -17,18 +17,7 @@
 
 ## What it does about it
 
-```mermaid
-flowchart LR
-    V[Monthly values] --> R[8 alert rules]
-    R --> S{Already told<br/>someone?}
-    S -->|no, or it got worse| E[Send e-mail]
-    S -->|yes, unchanged| L[Log only]
-    E --> O[Owner]
-    E -->|high| M[+ Risk manager]
-    E -->|critical| H[+ Head of risk]
-    E -->|red for 2+ months| C[+ CRO]
-    style C fill:#dc2626,color:#fff
-```
+<p align="center"><img src="docs/diagrams/what-it-does-about-it.png" alt="What it does about it: Monthly values, 8 alert rules, Already told someone?, Send e-mail, Log only, Owner, + Risk manager, + Head of risk, + CRO" width="784"></p>
 
 Over the year, 39 monthly alerts became only **20 e-mails**. The other 19 were repeats, so nobody was told twice.
 
